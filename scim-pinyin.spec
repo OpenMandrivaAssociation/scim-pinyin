@@ -1,10 +1,10 @@
 Summary:	Chinese input module for Smart Chinese/Common Input Method platform
 Name:		scim-pinyin
 Version:	0.5.92
-Release:	2
+Release:	3
 License:	GPLv2+
 Group:		System/Internationalization
-Url:		https://www.scim-im.org
+Url:		https://github.com/scim-im/scim-pinyin
 Source0:	http://dl.sourceforge.net/scim/%{name}-%{version}.tar.gz
 Patch0:		scim-pinyin-showallkeys.patch
 Patch1:		scim-pinyin-0.5.91-save-in-temp.patch
