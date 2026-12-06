@@ -35,10 +35,10 @@ wish to enter Chinese text using the Pinyin input method.
 
 %prep
 %setup -q
-%patch0 -p1
-%patch1 -p1
-%patch2 -p1
-%patch3 -p1
+%patch 0 -p1
+%patch 1 -p1
+%patch 2 -p1
+%patch 3 -p1
 
 %build
 autoreconf -fi
